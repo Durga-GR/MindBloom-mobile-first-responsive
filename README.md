@@ -87,13 +87,3 @@ Or use VS Code with the **Live Server** extension:
 
 ---
 
-## 📋 Task Objective
-
-This project was built as part of **Task 4 — Make a Website Mobile-Friendly Using CSS Media Queries**.
-
-Key concepts demonstrated:
-- Writing media queries targeting `max-width: 768px` and `max-width: 480px`
-- Stacking multi-column layouts vertically on small screens
-- Collapsing desktop nav into a hamburger menu
-- Scaling images and containers to prevent overflow
-- Reducing font sizes and padding for mobile viewports
